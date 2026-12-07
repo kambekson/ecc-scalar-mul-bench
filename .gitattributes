@@ -1,0 +1,11 @@
+# Preserve exact raw bytes so SHA-256 hashes in results_v3/manifest_v3.json remain verifiable across OSes
+*.cpp -text
+*.hpp -text
+*.rs -text
+*.py -text
+*.csv -text
+*.json -text
+*.txt -text
+*.toml -text
+*.lock -text
+*.png binary

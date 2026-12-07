@@ -1,0 +1,8 @@
+﻿DATE_UTC=2026-12-02T12:42:20.1173683Z
+CPU=12th Gen Intel(R) Core(TM) i7-12700H | Cores=14 | Logical=20 | MaxClockMHz=2300
+RAM_GB=15.73
+OS=Microsoft Windows 11 Pro (10.0.26300)
+GPP=g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+RUSTC=rustc 1.100.1 (20ddd0171 2026-11-25)
+CARGO=cargo 1.100.1 (3acc79c0c 2026-11-05)
+PYTHON=Python 3.12.10

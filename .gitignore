@@ -1,0 +1,21 @@
+# Compiled C++ binaries & objects
+ecc_stand_cpp/ecc_stand
+ecc_stand_cpp/ecc_stand.exe
+*.exe
+*.o
+*.obj
+*.pdb
+
+# Rust build artifacts
+ecc_stand_rust/target/
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Word temporary files
+.DS_Store
+Thumbs.db
+~$*
